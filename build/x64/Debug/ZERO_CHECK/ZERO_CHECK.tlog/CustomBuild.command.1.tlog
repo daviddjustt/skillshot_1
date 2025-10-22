@@ -1,0 +1,10 @@
+^C:\USERS\DAVID\DESKTOP\TARGET\BUILD\CMAKEFILES\2226AB17663936B830D78EF51126A4C3\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/david/Desktop/Target -BC:/Users/david/Desktop/Target/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/Users/david/Desktop/Target/build/ProcessadorDeAlvos.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

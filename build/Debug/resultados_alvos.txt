@@ -1,0 +1,111 @@
+========================================
+Arquivo: 9e930c0d9e993b9e178d039349fbb89cawsaccesskeyidakiatclmsgfx4j7tu445expires1731681658signaturer2blvqtvob3xjdn8nsc9shnko8c43d-4ddd1916689c66e2f317001457017201-1024-1024.jpg
+Centro do Alvo: (386, 454)
+Tiros Encontrados: 19
+  - Tiro ID 1: Coordenada (100, 776), Distancia (pixels L1): 608
+  - Tiro ID 2: Coordenada (12, 495), Distancia (pixels L1): 415
+  - Tiro ID 3: Coordenada (48, 478), Distancia (pixels L1): 362
+  - Tiro ID 4: Coordenada (652, 468), Distancia (pixels L1): 280
+  - Tiro ID 5: Coordenada (645, 456), Distancia (pixels L1): 261
+  - Tiro ID 6: Coordenada (680, 356), Distancia (pixels L1): 392
+  - Tiro ID 7: Coordenada (681, 339), Distancia (pixels L1): 410
+  - Tiro ID 8: Coordenada (188, 308), Distancia (pixels L1): 344
+  - Tiro ID 9: Coordenada (169, 281), Distancia (pixels L1): 390
+  - Tiro ID 10: Coordenada (390, 457), Distancia (pixels L1): 7
+  - Tiro ID 11: Coordenada (519, 186), Distancia (pixels L1): 401
+  - Tiro ID 12: Coordenada (521, 172), Distancia (pixels L1): 417
+  - Tiro ID 13: Coordenada (824, 456), Distancia (pixels L1): 440
+  - Tiro ID 14: Coordenada (433, 498), Distancia (pixels L1): 91
+  - Tiro ID 15: Coordenada (136, 127), Distancia (pixels L1): 577
+  - Tiro ID 16: Coordenada (68, 114), Distancia (pixels L1): 658
+  - Tiro ID 17: Coordenada (197, 103), Distancia (pixels L1): 540
+  - Tiro ID 18: Coordenada (478, 493), Distancia (pixels L1): 131
+  - Tiro ID 19: Coordenada (655, 372), Distancia (pixels L1): 351
+
+========================================
+Arquivo: b2456b37171fcd14b17b527b1261690a.jpg
+Centro do Alvo: (210, 324)
+Tiros Encontrados: 18
+  - Tiro ID 1: Coordenada (178, 609), Distancia (pixels L1): 317
+  - Tiro ID 2: Coordenada (300, 555), Distancia (pixels L1): 321
+  - Tiro ID 3: Coordenada (212, 558), Distancia (pixels L1): 236
+  - Tiro ID 4: Coordenada (369, 537), Distancia (pixels L1): 372
+  - Tiro ID 5: Coordenada (33, 520), Distancia (pixels L1): 373
+  - Tiro ID 6: Coordenada (209, 449), Distancia (pixels L1): 126
+  - Tiro ID 7: Coordenada (370, 442), Distancia (pixels L1): 278
+  - Tiro ID 8: Coordenada (81, 327), Distancia (pixels L1): 132
+  - Tiro ID 9: Coordenada (32, 324), Distancia (pixels L1): 178
+  - Tiro ID 10: Coordenada (391, 322), Distancia (pixels L1): 183
+  - Tiro ID 11: Coordenada (338, 324), Distancia (pixels L1): 128
+  - Tiro ID 12: Coordenada (208, 324), Distancia (pixels L1): 2
+  - Tiro ID 13: Coordenada (205, 197), Distancia (pixels L1): 132
+  - Tiro ID 14: Coordenada (212, 285), Distancia (pixels L1): 41
+  - Tiro ID 15: Coordenada (204, 141), Distancia (pixels L1): 189
+  - Tiro ID 16: Coordenada (205, 215), Distancia (pixels L1): 114
+  - Tiro ID 17: Coordenada (47, 95), Distancia (pixels L1): 392
+  - Tiro ID 18: Coordenada (344, 79), Distancia (pixels L1): 379
+
+========================================
+Arquivo: istockphoto-853736050-612x612.jpg
+Centro do Alvo: (316, 214)
+Tiros Encontrados: 9
+  - Tiro ID 1: Coordenada (106, 394), Distancia (pixels L1): 390
+  - Tiro ID 2: Coordenada (279, 385), Distancia (pixels L1): 208
+  - Tiro ID 3: Coordenada (118, 358), Distancia (pixels L1): 342
+  - Tiro ID 4: Coordenada (412, 385), Distancia (pixels L1): 267
+  - Tiro ID 5: Coordenada (201, 285), Distancia (pixels L1): 186
+  - Tiro ID 6: Coordenada (160, 255), Distancia (pixels L1): 197
+  - Tiro ID 7: Coordenada (345, 233), Distancia (pixels L1): 48
+  - Tiro ID 8: Coordenada (290, 231), Distancia (pixels L1): 43
+  - Tiro ID 9: Coordenada (211, 197), Distancia (pixels L1): 122
+
+========================================
+Arquivo: png-transparent-shooting-target-graphy-bullet-others-area-stock-photography-shooting-target.png
+Centro do Alvo: (460, 300)
+Tiros Encontrados: 10
+  - Tiro ID 1: Coordenada (496, 483), Distancia (pixels L1): 219
+  - Tiro ID 2: Coordenada (318, 431), Distancia (pixels L1): 273
+  - Tiro ID 3: Coordenada (516, 407), Distancia (pixels L1): 163
+  - Tiro ID 4: Coordenada (697, 306), Distancia (pixels L1): 243
+  - Tiro ID 5: Coordenada (419, 303), Distancia (pixels L1): 44
+  - Tiro ID 6: Coordenada (504, 286), Distancia (pixels L1): 58
+  - Tiro ID 7: Coordenada (473, 263), Distancia (pixels L1): 50
+  - Tiro ID 8: Coordenada (362, 256), Distancia (pixels L1): 142
+  - Tiro ID 9: Coordenada (517, 142), Distancia (pixels L1): 215
+  - Tiro ID 10: Coordenada (272, 136), Distancia (pixels L1): 352
+
+========================================
+Arquivo: target-for-shooter-1-1157333.jpg
+Centro do Alvo: (574, 612)
+Tiros Encontrados: 5
+  - Tiro ID 1: Coordenada (578, 1134), Distancia (pixels L1): 526
+  - Tiro ID 2: Coordenada (1103, 608), Distancia (pixels L1): 533
+  - Tiro ID 3: Coordenada (577, 611), Distancia (pixels L1): 4
+  - Tiro ID 4: Coordenada (578, 86), Distancia (pixels L1): 530
+  - Tiro ID 5: Coordenada (593, 622), Distancia (pixels L1): 29
+
+========================================
+Arquivo: Tiro-preciso-1.jpg
+Centro do Alvo: (292, 378)
+Tiros Encontrados: 8
+  - Tiro ID 1: Coordenada (4, 663), Distancia (pixels L1): 573
+  - Tiro ID 2: Coordenada (296, 382), Distancia (pixels L1): 8
+  - Tiro ID 3: Coordenada (304, 85), Distancia (pixels L1): 305
+  - Tiro ID 4: Coordenada (596, 2), Distancia (pixels L1): 680
+  - Tiro ID 5: Coordenada (565, 24), Distancia (pixels L1): 627
+  - Tiro ID 6: Coordenada (515, 51), Distancia (pixels L1): 550
+  - Tiro ID 7: Coordenada (74, 41), Distancia (pixels L1): 555
+  - Tiro ID 8: Coordenada (23, 16), Distancia (pixels L1): 631
+
+========================================
+Arquivo: WhatsApp Image 2025-10-22 at 17.29.10.jpeg
+Centro do Alvo: (360, 640)
+Tiros Encontrados: 7
+  - Tiro ID 1: Coordenada (408, 1235), Distancia (pixels L1): 643
+  - Tiro ID 2: Coordenada (32, 1242), Distancia (pixels L1): 930
+  - Tiro ID 3: Coordenada (646, 1217), Distancia (pixels L1): 863
+  - Tiro ID 4: Coordenada (7, 1160), Distancia (pixels L1): 873
+  - Tiro ID 5: Coordenada (47, 1149), Distancia (pixels L1): 822
+  - Tiro ID 6: Coordenada (136, 1195), Distancia (pixels L1): 779
+  - Tiro ID 7: Coordenada (310, 1216), Distancia (pixels L1): 626
+
